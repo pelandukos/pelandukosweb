@@ -273,7 +273,7 @@ body {
   background: rgba(255, 255, 255, 0.95);
   border-top: 1px solid var(--line);
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   z-index: 50;
 }
 
