@@ -40,12 +40,14 @@
   function updateLangLinks(lang) {
     document.querySelectorAll("[data-preserve-lang]").forEach((link) => {
       const href = link.getAttribute("href");
-      if (!href || href.startsWith("http") || href.startsWith("#")) {
+      if (!href || href.startsWith("#")) {
         return;
       }
       const url = new URL(href, window.location.origin);
       url.searchParams.set("lang", lang);
-      link.setAttribute("href", url.pathname + url.search + url.hash);
+      link.setAttribute("href", url.origin === window.location.origin
+        ? url.pathname + url.search + url.hash
+        : url.href);
     });
   }
 
