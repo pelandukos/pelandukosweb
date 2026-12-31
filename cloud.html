@@ -3,13 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cloud | PelandukOS</title>
-    <meta name="description" content="Find the PelandukOS image for Microsoft Azure on Microsoft Marketplace." />
+    <title>PelandokOS on Cloud</title>
+    <meta name="description" content="Find PelandukOS images on Microsoft Marketplace and Alibaba Cloud Marketplace." />
     <link rel="canonical" href="https://pelandukos.tunnelbiz.com/cloud.html" />
     <link rel="icon" href="assets/images/pelandukos-logo.png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="landing.css" />
     <link rel="stylesheet" href="sponsor.css" />
+    <link rel="stylesheet" href="cloud.css" />
   </head>
   <body class="landing sponsor-page">
     <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -48,10 +49,27 @@
       </header>
       <main id="main" class="sponsor-content">
         <header class="sponsor-heading">
-          <h1 data-i18n="heading">PelandukOS on Microsoft Azure</h1>
-          <p data-i18n="intro">Run PelandukOS on Azure using the Debian-based Linux image published by Tunnelbiz Studio.</p>
-          <a class="btn-main" href="https://marketplace.microsoft.com/en-us/product/tunnelbiz.pelanduk_os?tab=Overview" data-i18n="listing">View on Microsoft Marketplace</a>
+          <h1 data-i18n="heading">PelandokOS on Cloud</h1>
+          <p data-i18n="intro">Run PelandukOS Linux on Microsoft Azure or Alibaba Cloud.</p>
         </header>
+        <div class="cloud-providers">
+          <a class="cloud-provider azure" href="https://marketplace.microsoft.com/en-us/product/tunnelbiz.pelanduk_os?tab=Overview">
+            <img src="assets/images/azure.svg" width="64" height="64" alt="" />
+            <strong>Microsoft Azure</strong>
+            <span class="cloud-action">
+              <span data-i18n="azureListing">View on Microsoft Marketplace</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+          <a class="cloud-provider alibaba" href="https://market.alibabacloud.com/detail/sgcmjj00037320.html?spm=a3c0i.29891717.0.0.7bbb25dbpacWbJ">
+            <img src="assets/images/alibabacloud.svg" width="64" height="64" alt="" />
+            <strong>Alibaba Cloud</strong>
+            <span class="cloud-action">
+              <span data-i18n="alibabaListing">View on Alibaba Cloud Marketplace</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+        </div>
       </main>
       <footer class="site-footer">
         <a class="brand" href="index.html"
@@ -77,7 +95,7 @@
     <script>
       window.PAGE_I18N = {
         en: {
-          metaTitle: "Cloud | PelandukOS",
+          metaTitle: "PelandokOS on Cloud",
           skip: "Skip to content",
           navDownload: "Download",
           navEditions: "Editions",
@@ -86,14 +104,15 @@
           navPackaging: "Packages",
           about: "About",
           merch: "Merchandise",
-          heading: "PelandukOS on Microsoft Azure",
-          intro: "Run PelandukOS on Azure using the Debian-based Linux image published by Tunnelbiz Studio.",
-          listing: "View on Microsoft Marketplace",
+          heading: "PelandokOS on Cloud",
+          intro: "Run PelandukOS Linux on Microsoft Azure or Alibaba Cloud.",
+          azureListing: "View on Microsoft Marketplace",
+          alibabaListing: "View on Alibaba Cloud Marketplace",
           footer: "An open source project by Tunnelbiz Studio, Malaysia.",
           privacy: "Privacy & advertising"
         },
         ms: {
-          metaTitle: "Cloud | PelandukOS",
+          metaTitle: "PelandokOS on Cloud",
           skip: "Langkau ke kandungan",
           navDownload: "Muat turun",
           navEditions: "Edisi",
@@ -102,9 +121,10 @@
           navPackaging: "Pakej",
           about: "Tentang",
           merch: "Barangan",
-          heading: "PelandukOS di Microsoft Azure",
-          intro: "Jalankan PelandukOS di Azure menggunakan imej Linux berasaskan Debian yang diterbitkan oleh Tunnelbiz Studio.",
-          listing: "Lihat di Microsoft Marketplace",
+          heading: "PelandokOS on Cloud",
+          intro: "Jalankan PelandukOS Linux di Microsoft Azure atau Alibaba Cloud.",
+          azureListing: "Lihat di Microsoft Marketplace",
+          alibabaListing: "Lihat di Alibaba Cloud Marketplace",
           footer: "Projek sumber terbuka oleh Tunnelbiz Studio, Malaysia.",
           privacy: "Privasi & pengiklanan"
         }
