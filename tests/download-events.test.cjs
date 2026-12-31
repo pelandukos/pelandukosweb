@@ -54,3 +54,38 @@ test("ignore right-clicks, cancelled clicks, checksums and unrelated links", () 
   activate(link, "auxclick", 1);
   assert.equal(events.length, 1);
 });
+
+test("public totals are shared per file, and stale responses cannot undo a click", async () => {
+  const [, download, href] = links[0];
+  const file = href.split("/").pop();
+  const counter = { textContent: "—" };
+  const link = { href, dataset: { download }, closest: () => ({querySelector: () => counter}) };
+  const requests = [];
+  const listeners = {};
+  const downloads = {
+    contains: () => true,
+    querySelectorAll: () => [link],
+    addEventListener: (type, fn) => { listeners[type] = fn; },
+  };
+  const window = { addEventListener() {} };
+  const document = { getElementById: () => downloads };
+  const fetch = (url, opts) => new Promise(resolve => {
+    requests.push({ opts, reply: n => resolve({ok: true, json: async () => ({[file]: n})}) });
+  });
+  vm.runInNewContext(code, { window, document, URL, URLSearchParams, fetch });
+  const event = { type: "click", button: 0, target: { closest: () => link } };
+  listeners.click(event);
+  assert.equal(requests.length, 1);
+  listeners.click({ ...event, isTrusted: true });
+  assert.equal(requests.length, 2);
+  assert.equal(requests[0].opts.method, "GET");
+  assert.equal(requests[1].opts.method, "POST");
+  assert.equal(requests[1].opts.body.get("file"), file);
+  assert.equal(requests[1].opts.keepalive, true);
+  requests[1].reply(7);
+  await new Promise(setImmediate);
+  assert.equal(counter.textContent, "7");
+  requests[0].reply(6);
+  await new Promise(setImmediate);
+  assert.equal(counter.textContent, "7");
+});

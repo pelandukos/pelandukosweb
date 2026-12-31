@@ -8,7 +8,7 @@
       window.dataLayer.push({"gtm.start": Date.now(), event: "gtm.js"});
     </script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KGQHPGCM"></script>
-    <script defer src="download-events.js"></script>
+    <script defer src="download-events.js?v=2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PelandukOS | Your space. Your Linux.</title>
     <meta
@@ -29,7 +29,7 @@
     <link rel="canonical" href="https://pelandukos.tunnelbiz.com/" />
     <link rel="icon" href="assets/images/pelandukos-logo.png" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="landing.css" />
+    <link rel="stylesheet" href="landing.css?v=2" />
     <meta name="google-adsense-account" content="ca-pub-6407931689016181" />
     <script
       async
@@ -378,7 +378,12 @@
           <div class="download-grid">
             <article class="download-archive" aria-labelledby="live-amd64">
               <h3 id="live-amd64">Live GNOME <span class="download-arch">amd64</span></h3>
-              <p class="download-size">4.83 GiB</p>
+              <p class="download-size">
+                <span>4.83 GiB</span>
+                <span class="download-count" aria-live="polite">
+                  <span data-i18n="clicks">Clicks</span> <span data-count>—</span>
+                </span>
+              </p>
               <p data-i18n="liveAmd64">
                 Live desktop for 64-bit Intel and AMD PCs. Rimau Panel is optional when installing Server CLI or XFCE.
               </p>
@@ -392,7 +397,12 @@
             </article>
             <article class="download-archive" aria-labelledby="live-arm64">
               <h3 id="live-arm64">Live GNOME <span class="download-arch">ARM64</span></h3>
-              <p class="download-size">1.72 GiB</p>
+              <p class="download-size">
+                <span>1.72 GiB</span>
+                <span class="download-count" aria-live="polite">
+                  <span data-i18n="clicks">Clicks</span> <span data-count>—</span>
+                </span>
+              </p>
               <p data-i18n="liveArm64">Live desktop with applications for ARM64 devices with UEFI.</p>
               <div class="actions">
                 <a class="btn-ghost" aria-describedby="live-arm64" data-download="live-arm64"
@@ -404,7 +414,12 @@
             </article>
             <article class="download-archive" aria-labelledby="minimal-amd64">
               <h3 id="minimal-amd64"><span data-i18n="minimalTitle">Minimal Installer</span> <span class="download-arch">amd64</span></h3>
-              <p class="download-size">2.27 GiB</p>
+              <p class="download-size">
+                <span>2.27 GiB</span>
+                <span class="download-count" aria-live="polite">
+                  <span data-i18n="clicks">Clicks</span> <span data-count>—</span>
+                </span>
+              </p>
               <p data-i18n="minimalAmd64">Basic graphical installer for 64-bit Intel and AMD PCs.</p>
               <div class="actions">
                 <a class="btn-ghost" aria-describedby="minimal-amd64" data-download="minimal-amd64"
@@ -416,7 +431,12 @@
             </article>
             <article class="download-archive" aria-labelledby="minimal-arm64">
               <h3 id="minimal-arm64"><span data-i18n="minimalTitle">Minimal Installer</span> <span class="download-arch">ARM64</span></h3>
-              <p class="download-size">831 MiB</p>
+              <p class="download-size">
+                <span>831 MiB</span>
+                <span class="download-count" aria-live="polite">
+                  <span data-i18n="clicks">Clicks</span> <span data-count>—</span>
+                </span>
+              </p>
               <p data-i18n="minimalArm64">Basic graphical installer for ARM64 devices with UEFI.</p>
               <div class="actions">
                 <a class="btn-ghost" aria-describedby="minimal-arm64" data-download="minimal-arm64"
@@ -428,7 +448,12 @@
             </article>
             <article class="download-archive download-board" aria-labelledby="raspberry-pi">
               <h3 id="raspberry-pi">Raspberry Pi 5 <span class="download-arch">ARM64</span></h3>
-              <p class="download-size">3.7.2 · 1.73 GiB · IMG.ZST</p>
+              <p class="download-size">
+                <span>3.7.2 · 1.73 GiB · IMG.ZST</span>
+                <span class="download-count" aria-live="polite">
+                  <span data-i18n="clicks">Clicks</span> <span data-count>—</span>
+                </span>
+              </p>
               <p data-i18n="raspberryPi">
                 Community image for Raspberry Pi 5. Write it with the Use custom option in Raspberry Pi Imager.
               </p>
@@ -551,6 +576,7 @@
           caption4: "Slide to power off",
           caption5: "Minimal Installer",
           caption6: "Server with XFCE",
+          clicks: "Clicks",
           downloadTitle: "Download PelandukOS 3.7.3",
           downloadText:
             "Choose a download for your processor or device. The Minimal Installer downloads GNOME or XFCE via APT and requires an internet connection.",
@@ -628,6 +654,7 @@
           caption4: "Luncur untuk tutup kuasa",
           caption5: "Pemasang Minimal",
           caption6: "Server dengan XFCE",
+          clicks: "Klik",
           downloadTitle: "Muat turun PelandukOS 3.7.3",
           downloadText:
             "Pilih muat turun mengikut pemproses atau peranti. Pemasang Minimal memerlukan sambungan Internet untuk memuat turun GNOME atau XFCE melalui APT.",
