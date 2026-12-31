@@ -15,8 +15,10 @@
       event.preventDefault();
       const img = link.querySelector("img");
       viewer.querySelector("img").src = link.href;
-      viewer.querySelector("img").alt = img.alt;
-      viewer.querySelector("p").textContent = img.alt;
+      const caption = link.closest("figure")?.querySelector("figcaption [data-i18n]");
+      const description = caption?.textContent || img.alt;
+      viewer.querySelector("img").alt = description;
+      viewer.querySelector("p").textContent = description;
       viewer.showModal();
     });
   });

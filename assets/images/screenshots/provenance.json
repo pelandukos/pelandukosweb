@@ -1,16 +1,41 @@
 {
-  "captured_on": "2026-10-21",
-  "iso": "PelandukOS-3.5-live-matched-amd64.iso",
-  "iso_sha256": "ffa8988240c1a370461d9f49ac8064052770478cca936e52cd0d08cbb6464533",
-  "method": "QEMU UEFI preview launched with PelandukOS ISO Builder services.qemu.qemu_arguments; QMP screendump; WebP quality 88",
+  "captured_on": "2026-12-31",
+  "release": "PelandukOS 3.7.3 Melaka",
+  "method": "QEMU UEFI, QMP screendump, WebP quality 92",
   "resolution": [
     1280,
     800
   ],
   "images": {
-    "desktop.webp": "GNOME live desktop",
-    "software.webp": "Native PelandukOS Software application, featured catalog",
-    "installer.webp": "Installer installation-type step: Server with XFCE selected"
-  },
-  "note": "Real VM captures. No desktop or application UI was generated or composited. Public v2 download is a separate, earlier release."
+    "desktop.webp": {
+      "description": "GNOME live desktop",
+      "iso": "PelandukOS-3.7.3-live-amd64-build6.iso",
+      "iso_sha256": "5340e7637b78001b63be44d56dbcc49feb6a0671e288bcc5b77b74f6e2d9a836"
+    },
+    "files.webp": {
+      "description": "Files home with tags",
+      "iso": "PelandukOS-3.7.3-live-amd64-build6.iso",
+      "iso_sha256": "5340e7637b78001b63be44d56dbcc49feb6a0671e288bcc5b77b74f6e2d9a836"
+    },
+    "software.webp": {
+      "description": "PelandukOS Software 3.7.3 featured catalog",
+      "iso": "PelandukOS-3.7.3-live-amd64-build6.iso",
+      "iso_sha256": "5340e7637b78001b63be44d56dbcc49feb6a0671e288bcc5b77b74f6e2d9a836"
+    },
+    "power.webp": {
+      "description": "Slide to power off",
+      "iso": "PelandukOS-3.7.3-live-amd64-build6.iso",
+      "iso_sha256": "5340e7637b78001b63be44d56dbcc49feb6a0671e288bcc5b77b74f6e2d9a836"
+    },
+    "minimal.webp": {
+      "description": "Minimal Installer welcome screen",
+      "iso": "PelandukOS-3.7.3-minimal-amd64.iso",
+      "iso_sha256": "156eca94ef6f0e039687fcd0fbab35e8c75687dcce8f0991a7ef529fe12e4af4"
+    },
+    "installer.webp": {
+      "description": "Server profile with XFCE selected",
+      "iso": "PelandukOS-3.7.3-Melaka-minimal-arm64.iso",
+      "iso_sha256": "ccb678c0df207ca210bd633acaeed483a74e97caba0a30f12ee0ff41d4d4324b"
+    }
+  }
 }
