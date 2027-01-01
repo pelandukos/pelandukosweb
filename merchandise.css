@@ -56,4 +56,3 @@
 @media (max-width: 560px) {
   .products { grid-template-columns: minmax(0, 1fr); }
 }
-.availability { margin: -12px 0 28px; font-weight: 600; color: #984309; }
