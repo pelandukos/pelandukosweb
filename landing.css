@@ -1342,7 +1342,7 @@ body:not(.landing) .brand img {
   background: #ff944d;
   color: #172537;
 }
-@media (max-width: 1050px) {
+@media (max-width: 1180px) {
   .landing .topbar { flex-wrap: wrap; }
   .download-section { scroll-margin-top: 165px; }
   .landing .header-nav {
